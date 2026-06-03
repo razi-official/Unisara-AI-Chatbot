@@ -1,0 +1,29 @@
+{
+  "firestore": {
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  },
+  "flutter": {
+    "platforms": {
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "unisara-ai",
+          "configurations": {
+            "android": "1:513236189073:android:53c12b7a9edf459ec12430",
+            "ios": "1:513236189073:ios:a6f8d04fce3e6877c12430",
+            "macos": "1:513236189073:ios:a6f8d04fce3e6877c12430",
+            "web": "1:513236189073:web:b125a309dfcca09ec12430",
+            "windows": "1:513236189073:web:811ef5de82516cc0c12430"
+          }
+        }
+      },
+      "android": {
+        "default": {
+          "projectId": "unisara-ai",
+          "appId": "1:513236189073:android:53c12b7a9edf459ec12430",
+          "fileOutput": "android/app/google-services.json"
+        }
+      }
+    }
+  }
+}
